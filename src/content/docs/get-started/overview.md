@@ -3,6 +3,14 @@ title: Überblick
 description: Was kumbuka ist, die persönliche/geteilte Grenze, die es definiert, und wo es läuft.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 kumbuka ist ein quelloffenes **Team-Gedächtnis-System für KI-Assistenten**. Es
 gibt einem Team einen dauerhaften, geteilten Ort für das Wissen, das ein
 Assistent über Konversationen hinweg mitführen sollte, und stellt dieses Wissen

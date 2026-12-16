@@ -1,3 +1,11 @@
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 # Security Policy
 
 We take the security of kumbuka seriously — especially the private-memory
@@ -32,9 +40,9 @@ not shippable. They are part of how we evaluate any change:
 
 1. **Private never leaks.** No admin, console, or team-facing API path can return
    a member's private rows. Enforced at the data-access layer, not the UI.
-2. **Tenant isolation.** No boundary lets one tenant's data reach another. (The
-   Community Edition is single-tenant; the isolation seam is load-bearing for the
-   commercial multi-tenant path.)
+2. **Tenant isolation.** No boundary lets one tenant's data reach another.
+   Tenants are separated by row-level security, and the policy fails closed: a
+   request not bound to a tenant sees no rows.
 3. **Operator sees no private content.** Running or administering the service
    grants no path to members' private memory.
 4. **Server-derived authorship.** An entry's author is set from the write channel
@@ -42,7 +50,7 @@ not shippable. They are part of how we evaluate any change:
 
 A deeper explanation of how the private guarantee is structurally enforced — and
 what disable vs. erasure mean for a member's memory — is in
-[docs/security.md](docs/security.md).
+[Security & privacy](https://docs.kumbuka.ai/en/operations/security/).
 
 ## Network-deployed service (AGPL §13)
 

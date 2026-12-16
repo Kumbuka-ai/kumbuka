@@ -3,6 +3,14 @@ title: MCP tools
 description: The five MCP tools an AI assistant calls to remember, recall, and forget a team's steering knowledge over a remote server.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 kumbuka exposes a remote **MCP server over Streamable HTTP** at `/mcp`, scoped to
 the authenticated user. Five tools make up the surface. The names are kept
 functional rather than brand-prefixed — the model reads them, and clarity beats

@@ -3,6 +3,14 @@ title: Overview
 description: What kumbuka is, the personal/shared boundary that defines it, and where it runs.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 kumbuka is an open-source **team memory system for AI assistants**. It gives a
 team a durable, shared place for the knowledge an assistant should carry across
 conversations, and serves that knowledge to MCP-capable AI clients over a remote

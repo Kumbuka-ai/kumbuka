@@ -3,6 +3,14 @@ title: Security & privacy
 description: The private-memory guarantee and how it is structurally enforced, disable vs. erasure, the release-blocking invariants, and the AGPL §13 network-source obligation.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 This page describes the security model of the Community Edition: the
 private-memory guarantee and how it is *structurally* enforced, what disabling
 versus erasing a member means for their memory, and the invariants kumbuka treats

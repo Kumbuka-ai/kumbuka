@@ -1,7 +1,8 @@
 # Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
-# All rights reserved. Copying, reproduction, distribution or any other
-# use of this file, in whole or in part, without the prior written
-# permission of the copyright holder is prohibited.
+# SPDX-License-Identifier: AGPL-3.0-only
+# This file is part of Kumbuka and is licensed under the GNU Affero
+# General Public License v3.0 only. See the LICENSE file in the
+# repository root for the full licence text.
 
 name: CI
 

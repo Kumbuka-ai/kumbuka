@@ -3,6 +3,14 @@ title: MCP-Tools
 description: Die fünf MCP-Tools, die ein KI-Assistent aufruft, um das steuernde Wissen eines Teams zu speichern, abzurufen und zu vergessen — bereitgestellt über einen Remote-Server.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 kumbuka stellt einen Remote-**MCP-Server über Streamable HTTP** unter `/mcp`
 bereit, der auf den authentifizierten Benutzer beschränkt ist. Fünf Tools bilden
 die Oberfläche. Die Namen sind bewusst funktional statt markenpräfigiert gehalten —
