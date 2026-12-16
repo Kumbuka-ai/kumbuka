@@ -3,6 +3,14 @@ title: Architecture
 description: The single Docker Compose stack — its components, topology, the backend's two OIDC roles, and how requests flow through it.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 kumbuka is a single **Docker Compose** stack. One backend serves both the AI-
 facing MCP surface and the team-facing admin API; it is the only component that
 talks to the identity provider. Everything else is a well-understood building

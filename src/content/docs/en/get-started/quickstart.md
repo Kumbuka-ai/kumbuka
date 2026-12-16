@@ -3,6 +3,14 @@ title: Quickstart
 description: Self-host the Community Edition as a single Docker Compose stack.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 The Community Edition is the free, self-hosted, single-tenant memory core. It
 runs as a single Docker Compose stack: the Quarkus backend, PostgreSQL, Keycloak
 (the identity provider), a Caddy edge, and the Next.js admin console served at

@@ -3,6 +3,14 @@ title: Editionen
 description: Die Open-Core-Grenze — was die kostenlose, selbst gehostete Community Edition heute ist und was der geplante kommerzielle Weg ergänzt, ehrlich dargestellt.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 kumbuka folgt einem **Open-Core**-Modell: ein vollständiger, kostenloser,
 quelloffener Kern mit einem geplanten kommerziellen Weg für Organisationen, die
 mehr benötigen. Diese Seite stellt die Grenze ehrlich dar — was die Community

@@ -3,6 +3,14 @@ title: Configuration
 description: The team policies set in the console and the deployment knobs set in the environment for the Community Edition.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 This page describes the configurable behavior of the Community Edition — the
 team policies set in the console and the deployment knobs set in the environment.
 The authoritative, always-current list of environment variables lives with the

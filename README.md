@@ -1,8 +1,9 @@
 <!--
 Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
-All rights reserved. Copying, reproduction, distribution or any other
-use of this file, in whole or in part, without the prior written
-permission of the copyright holder is prohibited.
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
 -->
 
 <p align="center">
@@ -25,6 +26,7 @@ permission of the copyright holder is prohibited.
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP-15233F?style=flat-square&logoColor=white" alt="MCP: Streamable HTTP"></a>
   <a href="https://starlight.astro.build"><img src="https://img.shields.io/badge/Astro%20Starlight-0.34-15233F?style=flat-square&logo=astro&logoColor=white" alt="Astro Starlight 0.34"></a>
   <a href="#private-memory-stays-private"><img src="https://img.shields.io/badge/private%20memory-author%20only-15233F?style=flat-square&labelColor=FF5B1F" alt="Private memory: author only"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-FF5B1F?style=flat-square" alt="License: AGPL-3.0"></a>
   <img src="https://img.shields.io/badge/status-pre--beta-C07B1E?style=flat-square" alt="Status: pre-beta">
 </p>
 
@@ -278,11 +280,10 @@ public issue for vulnerabilities.
 
 ## License
 
-This repository does not carry a licence file yet; until one is published, all
-rights to its content are reserved. Each code repository carries its own
-licence: the services and the conformance kit are published under the
-[GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.html),
-`cimd-proxy` under Apache-2.0 and `kumbuka-designsystem` under MIT — see the
-`LICENSE` file of each.
+This repository — the overview and the documentation site — is published under
+the [GNU Affero General Public License v3.0 only](LICENSE) (`AGPL-3.0-only`).
+Each code repository carries its own licence: the services and the conformance
+kit are published under the AGPL-3.0 as well, `cimd-proxy` under Apache-2.0 and
+`kumbuka-designsystem` under MIT — see the `LICENSE` file of each.
 
 © 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert

@@ -3,6 +3,14 @@ title: Editions
 description: The open-core boundary — what the free, self-hosted Community Edition is today, and what the planned commercial path adds, stated honestly.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 kumbuka follows an **open-core** model: a complete, free, open-source core, with
 a planned commercial path for organizations that need more. This page states the
 boundary honestly — what the Community Edition is today, and what the commercial

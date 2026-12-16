@@ -3,6 +3,14 @@ title: Connecting an assistant
 description: How to add kumbuka as a custom MCP connector in claude.ai and what an assistant can do once it is live.
 ---
 
+<!--
+Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+SPDX-License-Identifier: AGPL-3.0-only
+This file is part of Kumbuka and is licensed under the GNU Affero
+General Public License v3.0 only. See the LICENSE file in the
+repository root for the full licence text.
+-->
+
 kumbuka is reached by an AI client as a **custom MCP connector**: you enter the
 endpoint URL — nothing else. Once connected, the assistant can call the
 memory tools on your behalf — including your own private scope, because the
