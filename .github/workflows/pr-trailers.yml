@@ -1,0 +1,30 @@
+# Copyright (c) 2026 JBAConsult - Architekturberatung Johannes Bayer-Albert
+# All rights reserved. Copying, reproduction, distribution or any other
+# use of this file, in whole or in part, without the prior written
+# permission of the copyright holder is prohibited.
+
+# The trailer check (Kumbuka-ai/workflows, docs/changelog.md): red unless the
+# pull request description carries a well-formed `Worklist:` trailer. A file
+# of its own so that it runs on `edited` without running the whole CI again:
+# a description corrected after the fact turns the check green without a new
+# commit. It reports as `trailers`.
+name: pr-trailers
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  trailers:
+    name: trailers
+    # Own branches run on apollo, fork pull requests on a hosted runner.
+    runs-on: ${{ github.event.pull_request.head.repo.full_name == github.repository && 'apollo' || 'ubuntu-latest' }}
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: Kumbuka-ai/workflows/.github/actions/pr-trailers@65121e9e8f4400a9209f781e98b2df2847fddb96 # main
